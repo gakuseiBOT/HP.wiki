@@ -1,0 +1,1 @@
+GakuseiBOT WIKI にようこそ！！！
